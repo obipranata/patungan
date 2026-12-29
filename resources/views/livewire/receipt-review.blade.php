@@ -104,7 +104,7 @@
         </section>
         <div class="actions">
             <div><span>Total tagihan</span><strong aria-live="polite">{{ $rp($grand) }}</strong></div>
-            <button class="primary" type="submit" wire:loading.attr="disabled">{{ $host ? 'Simpan Perubahan' : 'Buat Patungan' }}</button>
+            <button class="primary" type="submit" wire:loading.attr="disabled">{{ $host ? 'Perbarui Patungan' : 'Buat Patungan' }}</button>
         </div>
     </form>
 </main>

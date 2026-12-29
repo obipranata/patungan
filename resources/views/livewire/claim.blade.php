@@ -44,7 +44,7 @@
             @if($notice || $problem)<p role="alert" class="problem">{{ $notice ?: $problem }}</p>@endif
             <div class="actions">
                 <div><span>Estimasi Total</span><strong aria-live="polite">{{ $rp($preview['total'] ?? 0) }}</strong></div>
-                <button type="submit" class="primary" wire:loading.attr="disabled" @disabled(!$preview)>{{ $personId ? 'Simpan Perubahan' : 'Konfirmasi Pesanan' }}</button>
+                <button type="submit" class="primary" wire:loading.attr="disabled" @disabled(!$preview)>{{ $personId ? 'Perbarui Pesanan' : 'Konfirmasi Pesanan' }}</button>
             </div>
         </div>
     </form>
