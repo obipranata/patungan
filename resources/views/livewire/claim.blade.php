@@ -10,7 +10,7 @@
     <form wire:submit="confirm" novalidate>
         <section>
             <label class="field">{{ $host ? 'Nama peserta' : 'Nama Kamu' }}
-                <span class="control"><input type="text" wire:model="name" maxlength="80" placeholder="Contoh: Andi" autocomplete="given-name"></span>
+                <span class="control"><input type="text" wire:model="name" maxlength="80" placeholder="Contoh: Obi" autocomplete="given-name"></span>
             </label>
         </section>
         @foreach($rows as ['item'=>$item,'remaining'=>$remaining,'groups'=>$groups])
